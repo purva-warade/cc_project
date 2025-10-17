@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    /*For smooth scrolling behavior*/
+    scroll-behavior: smooth;
+}
+.home .banner{
+    background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url(background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    margin-bottom: 30px;
+    position: relative;
+        /* max-width: 100%;
+    height: 100vh;
+        background-size: cover;
+        position: relative;
+        z-index: 1;
+        margin-bottom: 30px;
+        padding: 50px 0px; */
+}
+
+ .navi{
+    font-size: large; 
+     font-weight: 300; 
+     font-family: cursive; 
+    padding: 10px; 
+    text-decoration: none;
+    transition: 0.3s all;
+    color: #fff;
+    
+}
+ .active{
+    color:#ffff;
+    background-color:transparent;
+    
+}
+.headerset{
+    padding: 100px ;
+    /* position: relative; */
+    z-index: 1;
+}
+.headerset h2{
+    font-family: cursive;
+    font-size: 40px;
+    color: #fff; 
+    margin-top: 10px; 
+
+}
+.headerset h1{
+    font-family:cursive;
+    font-size: 80px;
+    font-weight: bold;
+    color: rgb(223, 94, 126);
+    margin-top: 20px; 
+     margin-bottom: 50px;
+}
+.items{
+    
+    width: 100%;
+    padding: 10px 10px 50px;
+    background-color: rgb(8, 8, 8);
+}
+.items h1{
+    font-family:cursive;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    color:#fff;
+    padding-top: 70px;
+}
+.card{
+    margin: 10px;
+    padding: 8px;
+ }
+
+.card h5{
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Gill Sans';
+    font-size: 23px;
+    margin-top: 7px;
+
+}
+/* .g {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    margin: 0 auto;
+} */
+  
+.card img {
+    width: 100%;
+    transition: 0.5s all ease-in-out;
+}
+  
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.menu h1{
+    padding: 50px 20px 0px ;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+.menu img{
+    size: 20px;
+}
+.items img{
+    size: 20px;
+}
+.menu .container{
+    padding: 20px;
+
+}
+.menu{
+    background-color: rgb(31, 29, 29);
+}
+.menu h1{
+    color: #fff;
+    font-family: cursive;
+}
+.about{
+    
+    width: 100%;
+    padding: 10px 0px 10px;
+}
+.about h1{
+    padding-top: 20px;
+    margin-bottom: 5px;
+    font-family:cursive;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffff;
+}
+.about .banner{
+    background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url(./imag/bgabout.jpg);
+    background-attachment: fixed;
+        background-size: cover;
+        position: relative;
+        z-index: 1;
+        padding: 50px 0px;
+    }
+
+.about p{
+    text-align:center;
+    color:rgb(255, 255, 255) ;
+    padding: 35px 20px;
+}
+.services{
+    width: 100%;
+    padding: 10px 10px 50px;
+    background-color: rgb(8, 8, 8);
+    margin-bottom: 20px;
+}
+.services h1{
+    padding-top: 70px ;
+    padding-bottom:40px;
+    margin-bottom: 5px;
+    font-family:cursive;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffff;
+}
+.services .single-service {
+    position: relative;
+    background-color: #ffff ;
+    padding: 20px 15px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: #33b5e5;
+    width: 100%;
+    transition: 0.5s all ease-in-out;
+}
+.single-service:hover{
+    transform: scale(1.05);
+    border-color:#0983af;
+    border-style: double;
+    border-width: 5px;
+
+}
+.services .fa {
+    color: #fff;
+    background-color: #33b5e5;
+    height: 60px;
+    width: 60px;
+    text-align: center;
+    border-radius: 50%;
+    line-height: 60px;
+}
+.services .single-service h5{
+    font-family:cursive;
+}
+.bt{
+    color:#0983af;
+    font-family: cursive;
+    font-weight: bolder;
+    font-size: 12px;
+    /* background-color: rgb(245, 230, 230); */
+    border-width:2px ;
+}
+.blog{
+    
+    width: 100%;
+    padding: 10px 0px 10px;
+    background-color: rgb(31, 29, 29);
+}
+.blog h1{
+    font-family:cursive;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+.contact {
+    background-color: rgb(31, 29, 29);
+    text-align: center;
+    padding: 20px;
+    
+}
+ .contact h1 {
+    color: #fff;
+    margin-bottom: 30px;
+    font-family:cursive;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+} 
+.contact p{
+    color: #fff;
+}
